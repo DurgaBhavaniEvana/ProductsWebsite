@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="./RegistrationForm.css">
+</head>
+<body>
+    <div id="form-container">
+        <h1>Registration Form</h1>
+        <p id="details-text">Please fill the details to register</p>
+        <form id="registration-form">
+            <label>First Name</label>
+            <input id="name" type="text" placeholder="Enter your name">
+            <label>Email Address</label>
+            <div>
+                <input id="email" type="text" placeholder="Enter your email" required>
+                <p id="errorEmail" class="error"></p>
+            </div>
+            <label>Password</label>
+            <div>
+                <input id="password" type="password" placeholder="Enter password">
+            <p id="errorPassword" class="error"></p>
+            </div>
+            <label>Mobile Number</label>
+            <input id="mobile" type="tel" placeholder="Enter mobile number">
+            <button>Register</button>
+            <p id="dont-have-account">Don't have account?<a href="../Login/login.html">Sign in</a></p>
+        </form>
+    </div>
+    <script src="./RegistrationForm.js"></script>
+</body>
+</html>

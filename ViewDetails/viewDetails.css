@@ -1,0 +1,53 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#container{
+    width: 700px;
+    background-color: bisque;
+    margin: auto;
+    padding: 10px 30px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+#product-details{
+    display: flex;
+}
+#product-details-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#product-details #buttons-container{
+    display: flex;
+    gap:20px;
+}
+#product-details #buttons-container button{
+    outline: none;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 7px;
+    color: white;
+}
+#product-details #buttons-container #add-to-cart{
+    background-color: blue;
+}
+#product-details #buttons-container #back-to-home{
+    background-color: red;
+}
+/*customer-reviews*/
+#customer-reviews{
+    width: 640px;
+    margin-top: 20px;
+}
+#review-container{
+    display: flex;
+    flex-direction: column;
+    gap:14px;
+}
+#review-container #review{
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+}
